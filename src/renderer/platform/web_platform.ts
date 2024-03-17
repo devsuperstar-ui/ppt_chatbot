@@ -5,9 +5,12 @@ import store from 'store'
 import { getOS, getBrowser } from '../packages/navigator'
 import { parseLocale } from '@/i18n/parser'
 import localforage from 'localforage'
+import WebExporter from "./web_exporter"
 
 export default class WebPlatform implements Platform {
     public type: PlatformType = 'web'
+
+    public exporter = new WebExporter()
 
     constructor() {
     }
