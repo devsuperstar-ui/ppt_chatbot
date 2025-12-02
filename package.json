@@ -137,7 +137,7 @@
     "postcss-simple-vars": "^7.0.1",
     "react-refresh": "^0.14.0",
     "react-test-renderer": "^18.2.0",
-    "rimraf": "^5.0.1",
+    "rimraf": "^6.1.2",
     "sass": "^1.62.1",
     "sass-loader": "^13.3.1",
     "string-replace-loader": "^3.2.0",
